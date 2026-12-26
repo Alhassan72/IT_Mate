@@ -1,0 +1,354 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قائمة الأجهزة — IT Mate – مساعدي التقني</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#172B4D',
+        'brand-blue': '#3478F6',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#166534',
+        'warning': '#EA580C',
+        'on-warning': '#212121',
+        'warning-container': '#FFEDD5',
+        'on-warning-container': '#9A3412',
+        'light-primary': '#172B4D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D7E2FF',
+        'light-on-primary-container': '#041B3C',
+        'light-secondary': '#0055C7',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EBF2FF',
+        'light-on-secondary-container': '#002C6F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F7FA',
+        'light-on-background': '#1E293B',
+        'light-surface': '#F5F7FA',
+        'light-on-surface': '#1E293B',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#EFF2F6',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'dark-primary': '#B4C7F1',
+        'dark-on-primary': '#172B4D',
+        'dark-primary-container': '#243B61',
+        'dark-on-primary-container': '#D7E2FF',
+        'dark-secondary': '#86A9FF',
+        'dark-on-secondary': '#002C6F',
+        'dark-secondary-container': '#00419C',
+        'dark-on-secondary-container': '#D9E2FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-container-lowest': '#1E293B',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#273549',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#334155',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between gap-gutter-md bg-light-surface">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">الأجهزة وعناوين IP</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">124 جهازاً مسجلاً في الشبكة</p>
+      </div>
+      <a href="../select-device-type/SelectDeviceType.html" class="min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary inline-flex items-center gap-gutter-xs shrink-0">
+        <span class="material-symbols-outlined text-[20px]">add</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">إضافة جهاز</span>
+      </a>
+    </header>
+
+    <!-- Search & Filter Bar -->
+    <div class="px-page-margin pb-gutter-md flex items-center gap-gutter-sm">
+      <div class="relative flex-1 flex items-center">
+        <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] absolute right-gutter-md pointer-events-none">search</span>
+        <input id="device-search" type="search" placeholder="ابحث باسم الجهاز أو IP..." class="w-full min-h-12 pr-10 pl-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+      </div>
+      <button type="button" aria-label="تصفية الأجهزة" class="w-12 h-12 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[22px]">tune</span>
+      </button>
+    </div>
+
+    <!-- Filter Chips -->
+    <div class="px-page-margin pb-gutter-md overflow-x-auto">
+      <div class="flex items-center gap-gutter-sm w-max">
+        <button type="button" data-type="all" aria-pressed="true" class="dev-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md whitespace-nowrap">الكل</button>
+        <button type="button" data-type="كمبيوتر" aria-pressed="false" class="dev-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap">كمبيوتر</button>
+        <button type="button" data-type="لابتوب" aria-pressed="false" class="dev-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap">لابتوب</button>
+        <button type="button" data-type="طابعة" aria-pressed="false" class="dev-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap">طابعة</button>
+        <button type="button" data-type="Scanner" aria-pressed="false" class="dev-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Scanner</button>
+      </div>
+    </div>
+
+    <!-- Devices Cards List -->
+    <main class="flex-1 px-page-margin pb-24 flex flex-col gap-gutter-md">
+      <div id="devices-container" class="flex flex-col gap-gutter-md">
+
+        <article data-type="طابعة" class="device-card bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-[0_2px_8px_rgba(23,43,77,0.05)] flex flex-col gap-gutter-md">
+          <a href="../device-details/DeviceDetails.html" class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded-md bg-light-secondary-container text-light-secondary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]">print</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">HP LaserJet Pro M404dn</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">طابعة • قسم المحاسبة</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant">chevron_left</span>
+          </a>
+          <div class="flex items-center justify-between bg-light-surface-container-low rounded-md px-gutter-md py-gutter-sm">
+            <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">192.168.10.45</span>
+            <button type="button" data-ip="192.168.10.45" class="copy-ip-btn inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[16px]">content_copy</span>
+              <span>نسخ IP</span>
+            </button>
+          </div>
+        </article>
+
+        <article data-type="كمبيوتر" class="device-card bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-[0_2px_8px_rgba(23,43,77,0.05)] flex flex-col gap-gutter-md">
+          <a href="../device-details/DeviceDetails.html" class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded-md bg-light-primary-container text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]">desktop_windows</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">PC-ACC-04 (خالد المنصور)</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">كمبيوتر • قسم المالية</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant">chevron_left</span>
+          </a>
+          <div class="flex items-center justify-between bg-light-surface-container-low rounded-md px-gutter-md py-gutter-sm">
+            <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">192.168.10.112</span>
+            <button type="button" data-ip="192.168.10.112" class="copy-ip-btn inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[16px]">content_copy</span>
+              <span>نسخ IP</span>
+            </button>
+          </div>
+        </article>
+
+        <article data-type="لابتوب" class="device-card bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-[0_2px_8px_rgba(23,43,77,0.05)] flex flex-col gap-gutter-md">
+          <a href="../device-details/DeviceDetails.html" class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded-md bg-success-container text-on-success-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]">laptop_mac</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">LT-HR-02 (سارة العتيبي)</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">لابتوب • الموارد البشرية</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant">chevron_left</span>
+          </a>
+          <div class="flex items-center justify-between bg-light-surface-container-low rounded-md px-gutter-md py-gutter-sm">
+            <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">192.168.12.34</span>
+            <button type="button" data-ip="192.168.12.34" class="copy-ip-btn inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[16px]">content_copy</span>
+              <span>نسخ IP</span>
+            </button>
+          </div>
+        </article>
+
+        <article data-type="Scanner" class="device-card bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-[0_2px_8px_rgba(23,43,77,0.05)] flex flex-col gap-gutter-md">
+          <a href="../device-details/DeviceDetails.html" class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded-md bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]">scanner</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Fujitsu fi-7160 Network</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Scanner • الأرشيف المركزي</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant">chevron_left</span>
+          </a>
+          <div class="flex items-center justify-between bg-light-surface-container-low rounded-md px-gutter-md py-gutter-sm">
+            <span dir="ltr" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">192.168.15.20</span>
+            <button type="button" data-ip="192.168.15.20" class="copy-ip-btn inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[16px]">content_copy</span>
+              <span>نسخ IP</span>
+            </button>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Empty State -->
+      <div id="dev-empty" hidden class="bg-light-surface-container-lowest rounded-lg p-gutter-xl border border-light-outline-variant text-center flex flex-col items-center gap-gutter-md">
+        <span class="material-symbols-outlined text-[40px] text-light-on-surface-variant">devices_off</span>
+        <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">لا توجد أجهزة مطابقة</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">تحقق من اسم الجهاز أو عنوان IP أو القسم.</p>
+      </div>
+    </main>
+
+    <!-- Floating Action Button -->
+    <a href="../select-device-type/SelectDeviceType.html" aria-label="إضافة جهاز جديد" class="fixed bottom-20 left-5 z-20 w-14 h-14 rounded-full bg-light-secondary text-light-on-secondary shadow-[0_4px_14px_rgba(0,85,199,0.35)] flex items-center justify-center">
+      <span class="material-symbols-outlined text-[26px]">add</span>
+    </a>
+
+    <!-- Copy Toast -->
+    <div id="copy-toast" hidden class="fixed bottom-24 inset-x-0 z-40 max-w-xs mx-auto bg-light-primary text-light-on-primary rounded-full px-gutter-lg py-gutter-sm shadow-lg text-center font-label text-label-md">
+      تم نسخ عنوان IP إلى الحافظة
+    </div>
+
+    <!-- Fixed Bottom Navigation -->
+    <nav aria-label="التنقل الرئيسي" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-xs">
+      <div class="grid grid-cols-4 gap-gutter-xs">
+        <a href="../home/Home.html" class="min-h-[56px] flex flex-col items-center justify-center gap-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-[24px]">home</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">الرئيسية</span>
+        </a>
+        <a href="../problems-list/ProblemsList.html" class="min-h-[56px] flex flex-col items-center justify-center gap-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-[24px]">build</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">المشكلات</span>
+        </a>
+        <a href="../devices-list/DevicesList.html" aria-current="page" class="min-h-[56px] flex flex-col items-center justify-center gap-gutter-xs rounded-md text-light-primary">
+          <span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">devices</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md font-semibold">الأجهزة</span>
+        </a>
+        <a href="../more/More.html" class="min-h-[56px] flex flex-col items-center justify-center gap-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-[24px]">grid_view</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">المزيد</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    const devSearch = document.getElementById('device-search');
+    const devChips = document.querySelectorAll('.dev-chip');
+    const devCards = document.querySelectorAll('.device-card');
+    const devEmpty = document.getElementById('dev-empty');
+    let activeType = 'all';
+
+    function filterDevices() {
+      const q = devSearch.value.trim().toLowerCase();
+      let visible = 0;
+      devCards.forEach(card => {
+        const matchType = activeType === 'all' || card.dataset.type === activeType;
+        const matchText = card.textContent.toLowerCase().includes(q);
+        const show = matchType && matchText;
+        card.hidden = !show;
+        if (show) visible++;
+      });
+      devEmpty.hidden = visible > 0;
+    }
+
+    devChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        activeType = chip.dataset.type;
+        devChips.forEach(c => {
+          const selected = c === chip;
+          c.setAttribute('aria-pressed', selected ? 'true' : 'false');
+          c.className = selected
+            ? 'dev-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md whitespace-nowrap'
+            : 'dev-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap';
+        });
+        filterDevices();
+      });
+    });
+
+    devSearch.addEventListener('input', filterDevices);
+
+    const toast = document.getElementById('copy-toast');
+    document.querySelectorAll('.copy-ip-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        toast.hidden = false;
+        setTimeout(() => toast.hidden = true, 2000);
+      });
+    });
+  </script>
+
+
+</body></html>

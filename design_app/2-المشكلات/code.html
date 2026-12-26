@@ -1,0 +1,340 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قائمة المشكلات — IT Mate – مساعدي التقني</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#172B4D',
+        'brand-blue': '#3478F6',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#166534',
+        'warning': '#EA580C',
+        'on-warning': '#212121',
+        'warning-container': '#FFEDD5',
+        'on-warning-container': '#9A3412',
+        'light-primary': '#172B4D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D7E2FF',
+        'light-on-primary-container': '#041B3C',
+        'light-secondary': '#0055C7',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EBF2FF',
+        'light-on-secondary-container': '#002C6F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F7FA',
+        'light-on-background': '#1E293B',
+        'light-surface': '#F5F7FA',
+        'light-on-surface': '#1E293B',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#EFF2F6',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'dark-primary': '#B4C7F1',
+        'dark-on-primary': '#172B4D',
+        'dark-primary-container': '#243B61',
+        'dark-on-primary-container': '#D7E2FF',
+        'dark-secondary': '#86A9FF',
+        'dark-on-secondary': '#002C6F',
+        'dark-secondary-container': '#00419C',
+        'dark-on-secondary-container': '#D9E2FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-container-lowest': '#1E293B',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#273549',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#334155',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between gap-gutter-md bg-light-surface">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">المشكلات والحلول</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">48 مشكلة موثقة بخطوات عملية</p>
+      </div>
+      <a href="../add-problem/AddProblem.html" class="min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary inline-flex items-center gap-gutter-xs shrink-0">
+        <span class="material-symbols-outlined text-[20px]">add</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">إضافة مشكلة</span>
+      </a>
+    </header>
+
+    <!-- Search & Filter Bar -->
+    <div class="px-page-margin pb-gutter-md flex items-center gap-gutter-sm">
+      <div class="relative flex-1 flex items-center">
+        <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] absolute right-gutter-md pointer-events-none">search</span>
+        <input id="problem-search" type="search" placeholder="ابحث عن مشكلة..." class="w-full min-h-12 pr-10 pl-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+      </div>
+      <button id="open-filter-btn" type="button" aria-label="تصفية وترتيب المشكلات" class="w-12 h-12 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[22px]">tune</span>
+      </button>
+    </div>
+
+    <!-- Horizontal Scrollable Category Chips -->
+    <div class="px-page-margin pb-gutter-md overflow-x-auto">
+      <div class="flex items-center gap-gutter-sm w-max">
+        <button type="button" data-cat="all" aria-pressed="true" class="cat-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md whitespace-nowrap">الكل</button>
+        <button type="button" data-cat="Windows" aria-pressed="false" class="cat-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Windows</button>
+        <button type="button" data-cat="Network" aria-pressed="false" class="cat-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Network</button>
+        <button type="button" data-cat="Printers" aria-pressed="false" class="cat-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Printers</button>
+        <button type="button" data-cat="Scanners" aria-pressed="false" class="cat-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Scanners</button>
+        <button type="button" data-cat="Hardware" aria-pressed="false" class="cat-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Hardware</button>
+        <button type="button" data-cat="Software" aria-pressed="false" class="cat-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Software</button>
+        <button type="button" data-cat="Domain &amp; Users" aria-pressed="false" class="cat-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Domain &amp; Users</button>
+        <button type="button" data-cat="Other" aria-pressed="false" class="cat-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Other</button>
+      </div>
+    </div>
+
+    <!-- Problems List -->
+    <main class="flex-1 px-page-margin pb-24 flex flex-col gap-gutter-md">
+      <div id="problems-container" class="flex flex-col gap-gutter-md">
+        <a href="../problem-details/ProblemDetails.html" data-category="Printers" class="problem-card bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-[0_2px_8px_rgba(23,43,77,0.05)] flex flex-col gap-gutter-sm">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">توقف طابعة HP عن الاستجابة عبر الشبكة</h2>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0">Printers</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">ظهور حالة Offline في ويندوز 11 رغم اتصال الطابعة بالراوتر، يتم الحل بتثبيت منفذ TCP/IP قياسي.</p>
+          <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary inline-flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]">format_list_numbered</span>
+              4 خطوات للحل
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">24 ديسمبر 2026</span>
+          </div>
+        </a>
+
+        <a href="../problem-details/ProblemDetails.html" data-category="Domain &amp; Users" class="problem-card bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-[0_2px_8px_rgba(23,43,77,0.05)] flex flex-col gap-gutter-sm">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">فشل علاقة الثقة مع الدومين (Trust Relationship)</h2>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded bg-light-primary-container text-light-on-primary-container font-label text-label-sm shrink-0">Domain &amp; Users</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">رسالة خطأ عند تسجيل دخول الموظف بعد تغيير اسم الجهاز، يعالج عبر PowerShell أو إعادة الانضمام.</p>
+          <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary inline-flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]">format_list_numbered</span>
+              3 خطوات للحل
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">21 ديسمبر 2026</span>
+          </div>
+        </a>
+
+        <a href="../problem-details/ProblemDetails.html" data-category="Network" class="problem-card bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-[0_2px_8px_rgba(23,43,77,0.05)] flex flex-col gap-gutter-sm">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">تعارض عناوين IP في شبكة الطابق الثاني</h2>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded bg-warning-container text-on-warning-container font-label text-label-sm shrink-0">Network</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">انقطاع متكرر للإنترنت بسبب تعيين عنوان ثابت مكرر، مع خطوات فحص DHCP وحجز MAC.</p>
+          <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary inline-flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]">format_list_numbered</span>
+              5 خطوات للحل
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">18 ديسمبر 2026</span>
+          </div>
+        </a>
+
+        <a href="../problem-details/ProblemDetails.html" data-category="Windows" class="problem-card bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-[0_2px_8px_rgba(23,43,77,0.05)] flex flex-col gap-gutter-sm">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">توقف شريط المهام وقائمة ابدأ عن الاستجابة</h2>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded bg-success-container text-on-success-container font-label text-label-sm shrink-0">Windows</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">إعادة تشغيل Windows Explorer وتشغيل أوامر SFC وDISM لإصلاح ملفات النظام التالفة.</p>
+          <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary inline-flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]">format_list_numbered</span>
+              3 خطوات للحل
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">12 ديسمبر 2026</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Empty State -->
+      <div id="empty-state" hidden class="bg-light-surface-container-lowest rounded-lg p-gutter-xl border border-light-outline-variant text-center flex flex-col items-center gap-gutter-md">
+        <span class="material-symbols-outlined text-[40px] text-light-on-surface-variant">search_off</span>
+        <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">لا توجد مشكلات مطابقة لبحثك</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">جرّب البحث بكلمة أخرى أو أضف مشكلة جديدة.</p>
+      </div>
+    </main>
+
+    <!-- Floating Action Button -->
+    <a href="../add-problem/AddProblem.html" aria-label="إضافة مشكلة جديدة" class="fixed bottom-20 left-5 z-20 w-14 h-14 rounded-full bg-light-secondary text-light-on-secondary shadow-[0_4px_14px_rgba(0,85,199,0.35)] flex items-center justify-center">
+      <span class="material-symbols-outlined text-[26px]">add</span>
+    </a>
+
+    <!-- Filter & Sort Bottom Sheet -->
+    <div id="filter-sheet" hidden class="fixed inset-0 z-40 max-w-md mx-auto bg-black/40 flex items-end">
+      <div class="w-full bg-light-surface-container-lowest rounded-t-xl p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">ترتيب وتصفية المشكلات</h2>
+          <button id="close-filter-btn" type="button" aria-label="إغلاق" class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">الترتيب حسب</span>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" class="min-h-[44px] rounded-md bg-light-primary text-light-on-primary font-label text-label-md">الأحدث أولاً</button>
+            <button type="button" class="min-h-[44px] rounded-md bg-light-surface-container text-light-on-surface font-label text-label-md">الأكثر استخداماً</button>
+          </div>
+        </div>
+        <button id="apply-filter-btn" type="button" class="w-full min-h-[48px] rounded-md bg-light-secondary text-light-on-secondary font-label text-label-lg">تطبيق</button>
+      </div>
+    </div>
+
+    <!-- Fixed Bottom Navigation -->
+    <nav aria-label="التنقل الرئيسي" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-xs">
+      <div class="grid grid-cols-4 gap-gutter-xs">
+        <a href="../home/Home.html" class="min-h-[56px] flex flex-col items-center justify-center gap-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-[24px]">home</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">الرئيسية</span>
+        </a>
+        <a href="../problems-list/ProblemsList.html" aria-current="page" class="min-h-[56px] flex flex-col items-center justify-center gap-gutter-xs rounded-md text-light-primary">
+          <span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">build</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md font-semibold">المشكلات</span>
+        </a>
+        <a href="../devices-list/DevicesList.html" class="min-h-[56px] flex flex-col items-center justify-center gap-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-[24px]">devices</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">الأجهزة</span>
+        </a>
+        <a href="../more/More.html" class="min-h-[56px] flex flex-col items-center justify-center gap-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-[24px]">grid_view</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">المزيد</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    const searchInput = document.getElementById('problem-search');
+    const chips = document.querySelectorAll('.cat-chip');
+    const cards = document.querySelectorAll('.problem-card');
+    const emptyState = document.getElementById('empty-state');
+    let activeCat = 'all';
+
+    function filterProblems() {
+      const q = searchInput.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach(card => {
+        const matchCat = activeCat === 'all' || card.dataset.category === activeCat;
+        const matchText = card.textContent.toLowerCase().includes(q);
+        const show = matchCat && matchText;
+        card.hidden = !show;
+        if (show) visible++;
+      });
+      emptyState.hidden = visible > 0;
+    }
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        activeCat = chip.dataset.cat;
+        chips.forEach(c => {
+          const selected = c === chip;
+          c.setAttribute('aria-pressed', selected ? 'true' : 'false');
+          c.className = selected
+            ? 'cat-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md whitespace-nowrap'
+            : 'cat-chip min-h-[36px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md whitespace-nowrap';
+        });
+        filterProblems();
+      });
+    });
+
+    searchInput.addEventListener('input', filterProblems);
+
+    const sheet = document.getElementById('filter-sheet');
+    document.getElementById('open-filter-btn').addEventListener('click', () => sheet.hidden = false);
+    document.getElementById('close-filter-btn').addEventListener('click', () => sheet.hidden = true);
+    document.getElementById('apply-filter-btn').addEventListener('click', () => sheet.hidden = true);
+  </script>
+
+
+</body></html>
